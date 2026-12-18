@@ -2,7 +2,8 @@ Source: shine
 Section: admin
 Priority: optional
 Maintainer: Stéphane Thiell <sthiell@stanford.edu>
-Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all, python3-setuptools,
+ python3-clustershell, python3-yaml
 Standards-Version: 4.7.0
 Rules-Requires-Root: no
 Homepage: https://github.com/stanford-rc/shine
